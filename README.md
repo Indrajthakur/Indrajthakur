@@ -1,5 +1,5 @@
 
-
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:A855F7&height=180&section=header&text=Indraraj%20Thakur&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%" />
 
