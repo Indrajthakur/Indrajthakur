@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Indraraj Thakur 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:A855F7&height=180&section=header&text=Indraraj%20Thakur&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 ### 💜 Developer · Code Alchemist · Future Full-Stack Engineer
 
@@ -19,14 +19,15 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science undergraduate passionate about building modern, scalable, and user-friendly web applications.
+I'm a Computer Science undergraduate passionate about building modern, responsive, and user-friendly web applications.
 
 - 🎓 Pursuing B.Tech in Computer Science & Engineering
 - 💻 Building full-stack web applications
 - 🚀 Working with React, Next.js, and TypeScript
-- ⚙️ Exploring REST APIs, authentication, and databases
-- 🌱 Learning cloud technologies and software architecture
-- 🧩 Improving problem-solving and data structures
+- ⚙️ Developing REST APIs and authentication systems
+- 🗄️ Exploring PostgreSQL and cloud databases
+- 🌱 Learning software architecture and cloud technologies
+- 🧠 Improving Data Structures and Algorithms
 - 🤝 Open to internships, freelance projects, and collaborations
 - 📍 Madhya Pradesh, India
 
@@ -50,7 +51,7 @@ I'm a Computer Science undergraduate passionate about building modern, scalable,
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase&theme=dark" alt="Backend Development" />
 
-### Tools & Deployment
+### Development Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,npm,postman&theme=dark" alt="Development Tools" />
 
@@ -62,7 +63,7 @@ I'm a Computer Science undergraduate passionate about building modern, scalable,
 
 ### 🍽️ Cravora — Food Discovery Platform
 
-A modern food discovery and ordering application designed to deliver an intuitive browsing experience.
+A modern food discovery and ordering application with an intuitive browsing experience.
 
 **Key Features**
 
@@ -70,14 +71,14 @@ A modern food discovery and ordering application designed to deliver an intuitiv
 - Interactive food menus
 - Shopping cart functionality
 - Search and filtering
+- Favorites management
 - Responsive user interface
 
 **Tech Stack**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss)
+![HTML](https://img.shields.io/badge/HTML-18181B?style=flat-square&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css3)
 
 [🌐 Live Demo](https://cravora-inky.vercel.app) · [📂 Source Code](https://github.com/Indrajthakur/Cravora)
 
@@ -85,7 +86,7 @@ A modern food discovery and ordering application designed to deliver an intuitiv
 
 ### 📚 StudyFlow — Student Productivity Suite
 
-A productivity platform designed to help students organize academic workflows and manage their daily activities.
+A productivity platform focused on student organization, academic workflows, and daily activities.
 
 **Tech Stack**
 
@@ -104,13 +105,14 @@ A full-stack task management application designed for everyday productivity and 
 **Key Features**
 
 - Create, edit, and delete tasks
-- Secure user authentication
+- Secure JWT authentication
 - User-specific task management
-- Search and advanced filtering
+- Search and filtering
 - Interactive dashboard
 - Dark and light themes
-- PWA support
+- Progressive Web App support
 - Push notification subscriptions
+- Cloud database integration
 
 **Tech Stack**
 
@@ -118,6 +120,7 @@ A full-stack task management application designed for everyday productivity and 
 ![CSS](https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css3)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript)
 ![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs)
+![Express](https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql)
 
 [🌐 Live Demo](https://task-manager-ax4n0fhoe-amra8.vercel.app/) · [📂 Source Code](https://github.com/Indrajthakur/Task-manager-app)
@@ -126,13 +129,13 @@ A full-stack task management application designed for everyday productivity and 
 
 ### ⚙️ Developer Backend — REST API
 
-A backend service built to provide secure authentication, database operations, and task management APIs.
+A backend service designed to provide secure authentication, database operations, and task management APIs.
 
 **Key Features**
 
 - RESTful API architecture
 - JWT-based authentication
-- Password hashing
+- Password hashing with bcrypt
 - PostgreSQL database integration
 - Protected API endpoints
 - User-specific data isolation
@@ -160,7 +163,7 @@ An experimental developer portfolio inspired by role-playing games and futuristi
 - Animated UI components
 - Skill progression system
 - Interactive project showcase
-- Personalized dashboard
+- Personalized developer dashboard
 
 [📂 Explore GitHub](https://github.com/Indrajthakur)
 
@@ -168,12 +171,12 @@ An experimental developer portfolio inspired by role-playing games and futuristi
 
 ### 🌐 Modern Developer Portfolio
 
-My personal developer website showcasing my projects, skills, experience, and development journey.
+My personal developer website showcasing projects, technical skills, experience, and my development journey.
 
 **Key Features**
 
 - Next.js and TypeScript
-- Modern responsive design
+- Modern responsive interface
 - Supabase-powered guestbook
 - Google OAuth authentication
 - GitHub activity integration
@@ -196,13 +199,25 @@ My personal developer website showcasing my projects, skills, experience, and de
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Indrajthakur&show_icons=true&include_all_commits=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=C9D1D9&v=3" alt="GitHub Statistics" />
+<img
+  width="48%"
+  src="https://github-readme-stats.vercel.app/api?username=Indrajthakur&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117"
+  alt="GitHub Statistics"
+/>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=Indrajthakur&theme=midnight-purple&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&v=3" alt="GitHub Streak" />
+<img
+  width="48%"
+  src="https://streak-stats.demolab.com/?user=Indrajthakur&theme=midnight-purple&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7"
+  alt="GitHub Streak"
+/>
 
 <br/><br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indrajthakur&layout=compact&langs_count=8&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9&v=3" alt="Most Used Languages" />
+<img
+  width="42%"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Indrajthakur&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117"
+  alt="Most Used Languages"
+/>
 
 </div>
 
@@ -212,7 +227,9 @@ My personal developer website showcasing my projects, skills, experience, and de
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Indrajthakur&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph" />
+[![Contribution Activity](https://img.shields.io/badge/View_Live_Contributions-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Indrajthakur#contribution-graph)
+
+[![Repositories](https://img.shields.io/badge/Explore_Repositories-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Indrajthakur?tab=repositories)
 
 </div>
 
@@ -222,10 +239,11 @@ My personal developer website showcasing my projects, skills, experience, and de
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Indrajthakur/Indrajthakur/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Indrajthakur/Indrajthakur/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</picture>
+<img
+  width="100%"
+  src="https://raw.githubusercontent.com/Indrajthakur/Indrajthakur/output/github-contribution-grid-snake-dark.svg"
+  alt="GitHub Contribution Snake"
+/>
 
 </div>
 
@@ -233,9 +251,10 @@ My personal developer website showcasing my projects, skills, experience, and de
 
 ## 🎯 Currently Working On
 
-- 🔨 Building and improving full-stack projects
-- 🔐 Secure authentication and backend development
+- 🔨 Building and improving full-stack applications
+- 🔐 Backend development and secure authentication
 - 🗄️ PostgreSQL and database management
+- ☁️ Cloud deployment and infrastructure
 - 📱 Progressive Web Applications
 - 🧠 Data Structures and Algorithms
 - 🌍 Open-source contributions
@@ -243,17 +262,38 @@ My personal developer website showcasing my projects, skills, experience, and de
 
 ---
 
+## 🗺️ Learning Roadmap
+
+- [x] HTML and CSS
+- [x] JavaScript Fundamentals
+- [x] Git and GitHub
+- [x] React.js
+- [x] Next.js
+- [x] TypeScript Fundamentals
+- [x] REST API Development
+- [x] JWT Authentication
+- [x] PostgreSQL Integration
+- [x] Cloud Deployment
+- [ ] Advanced Backend Architecture
+- [ ] Automated Testing
+- [ ] Docker and Containerization
+- [ ] CI/CD Pipelines
+- [ ] System Design
+- [ ] Advanced Data Structures and Algorithms
+
+---
+
 ## 🤝 Let's Collaborate
 
 I'm interested in working with developers, designers, and teams building meaningful digital experiences.
 
-I'm open to:
+**Open to opportunities:**
 
 - Software development internships
 - Full-stack development projects
 - Open-source collaborations
 - Freelance opportunities
-- Interesting technical discussions
+- Technical discussions
 
 <div align="center">
 
