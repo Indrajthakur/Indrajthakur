@@ -1,3 +1,4 @@
+[README (1).md](https://github.com/user-attachments/files/35882478/README.1.md)
 
 <div align="center">
 
@@ -201,7 +202,7 @@ My personal developer website showcasing projects, technical skills, experience,
 
 <img
   width="48%"
-  src="https://github-readme-stats.vercel.app/api?username=Indrajthakur&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117"
+  src="https://github-stats-extended.vercel.app/api?username=Indrajthakur&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117"
   alt="GitHub Statistics"
 />
 
